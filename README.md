@@ -43,11 +43,12 @@ public/                Put logo.svg, favicon, og-image.png here
 - [x] **Logo**: `components/Logo.jsx` (header + footer). Brand-purple copy in `public/logo.svg`.
 - [ ] **Waitlist form**: create a form endpoint (Formspree, Tally webhook, Mailchimp, or a Next.js API route),
       then copy `.env.example` to `.env.local` and set `NEXT_PUBLIC_WAITLIST_ENDPOINT`.
-      Also set it in Vercel/Netlify project settings. Without it the form only shows the success state.
+      Also set it in Vercel/Netlify project settings. Without it, signups aren't sent: the dev server fakes the success state,
+      and a production build shows an error asking people to try again or email.
 - [ ] **Founding-shop offer**: replace "a special launch rate" in `components/EarlyAccess.jsx` with the real offer.
 - [ ] **Instagram**: add a link in `components/Footer.jsx` once the handle exists (removed for now).
 - [x] **Favicon**: `app/icon.svg` + `app/apple-icon.png` (white logo on brand purple).
-- [ ] **Social image**: `app/opengraph-image.png` (1200×630; Next picks it up automatically).
+- [x] **Social image**: `app/opengraph-image.png` (1200×630; Next picks it up automatically). Alt text is in `app/opengraph-image.alt.txt`.
 - [ ] **Email**: set up the hello@purplelineco.com mailbox, then point the `mailto:` links in `Footer.jsx` and `EarlyAccess.jsx` at it (they go to a personal Gmail for now).
 
 ## Deploy
