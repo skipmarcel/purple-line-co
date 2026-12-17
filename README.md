@@ -41,10 +41,9 @@ public/                Put logo.svg, favicon, og-image.png here
 ## Before launch: TODO
 
 - [x] **Logo**: `components/Logo.jsx` (header + footer). Brand-purple copy in `public/logo.svg`.
-- [ ] **Waitlist form**: create a form endpoint (Formspree, Tally webhook, Mailchimp, or a Next.js API route),
-      then copy `.env.example` to `.env.local` and set `NEXT_PUBLIC_WAITLIST_ENDPOINT`.
-      Also set it in Vercel/Netlify project settings. Without it, signups aren't sent: the dev server fakes the success state,
-      and a production build shows an error asking people to try again or email.
+- [x] **Waitlist form**: live on purplelineco.com via Formspree. `NEXT_PUBLIC_WAITLIST_ENDPOINT` is set in the host's
+      project settings. Locally it's optional (copy `.env.example` to `.env.local`). Without it, signups aren't sent:
+      the dev server fakes the success state, and a production build shows an error asking people to try again or email.
 - [ ] **Founding-shop offer**: replace "a special launch rate" in `components/EarlyAccess.jsx` with the real offer.
 - [ ] **Instagram**: add a link in `components/Footer.jsx` once the handle exists (removed for now).
 - [x] **Favicon**: `app/icon.svg` + `app/apple-icon.png` (white logo on brand purple).
