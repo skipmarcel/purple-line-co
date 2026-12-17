@@ -16,7 +16,7 @@ export default function Hero() {
         and it keeps working without Wi-Fi.
       </p>
       <div className={styles.actions}>
-        <a className="btn btn-primary btn-lg" href="#early-access">
+        <a className="btn btn-ghost btn-lg" href="#early-access">
           Get early access <ArrowRight />
         </a>
       </div>
