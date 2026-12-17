@@ -25,17 +25,15 @@
   overflow: hidden;
 }
 
-.controls {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  flex-wrap: wrap;
-  padding-left: 15%;
-}
-.playBtn { min-height: 44px; padding: 0 18px; font-size: 15px; }
-.stepLabel { font-size: 15px; font-weight: 600; color: #3a3640; min-width: 190px; }
-.progress { flex: 1 1 200px; height: 4px; background: #e1dce8; border-radius: 4px; overflow: hidden; }
-.progressFill { height: 4px; background: var(--purple); }
+/* Large button above the iPad; jumps to it */
+.tryBtn { align-self: center; min-height: 68px; padding: 0 36px; font-size: 22px; gap: 12px; margin-bottom: 14px; }
+.kiosk { scroll-margin-top: 24px; }
+.kiosk:focus { outline: none; }
+.note { margin: 0; font-size: 15px; color: var(--muted); text-align: center; }
+
+/* Same breakpoint as WIDE in KioskDemo.jsx */
+@media (max-width: 899.98px) { .wideOnly { display: none; } .note { padding-left: 0; } }
+@media (min-width: 900px) { .smallOnly { display: none; } .note { padding-left: 15%; } }
 
 /* ---- ID Scan Shelf (the physical accessory, drawn beside the iPad) ---- */
 .shelf {
@@ -71,6 +69,10 @@
   display: flex;
   flex-direction: column;
   overflow: hidden;
+  transition: transform 0.5s ease, opacity 0.2s ease;
+}
+@media (prefers-reduced-motion: reduce) {
+  .miniCard { transition: none; }
 }
 .miniCardTop { height: 22%; background: var(--muted-2); }
 .miniCardBody { flex: 1; display: flex; gap: 8%; padding: 6%; }
@@ -80,8 +82,3 @@
 .miniCardLines span:first-child { height: 5px; background: #9a93a6; width: 90%; }
 .miniCardLines span:nth-child(2) { width: 70%; }
 .miniCardLines span:nth-child(3) { width: 60%; }
-
-@media (max-width: 640px) {
-  .figure, .controls { padding-left: 0; }
-  .shelf { display: none; }
-}

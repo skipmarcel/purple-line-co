@@ -14,6 +14,12 @@ export const ArrowRight = ({ size = 18 }) => (
   </svg>
 );
 
+export const ArrowDown = ({ size = 18 }) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" {...base} strokeWidth={2.25}>
+    <path d="M12 5v14" /><path d="m19 12-7 7-7-7" />
+  </svg>
+);
+
 export const Check = ({ size = 22, color = 'currentColor', strokeWidth = 2.5 }) => (
   <svg width={size} height={size} viewBox="0 0 24 24" {...base} stroke={color} strokeWidth={strokeWidth}>
     <path d="M20 6 9 17l-5-5" />
@@ -39,17 +45,5 @@ export const IdCard = ({ size = 32 }) => (
   <svg width={size} height={size} viewBox="0 0 24 24" {...base}>
     <rect width="20" height="14" x="2" y="5" rx="2" /><circle cx="8" cy="12" r="2" />
     <path d="M14 10h4" /><path d="M14 14h4" />
-  </svg>
-);
-
-export const Pause = ({ size = 16 }) => (
-  <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-    <rect x="6" y="4" width="4" height="16" rx="1" /><rect x="14" y="4" width="4" height="16" rx="1" />
-  </svg>
-);
-
-export const Play = ({ size = 16 }) => (
-  <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-    <path d="M7 4v16l13-8z" />
   </svg>
 );

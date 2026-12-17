@@ -22,19 +22,17 @@ app/
   globals.css          Brand tokens (colors, radii), buttons, base styles
 components/
   Header.jsx           Logo + "Get early access"
-  Hero.jsx             Headline, pitch, buttons ("Watch a check-in" restarts the demo)
+  Hero.jsx             Headline, pitch, "Get early access" button
   Features.jsx         The three selling points
   EarlyAccess.jsx      Waitlist form (email, shop, artists) with validation + success state
   Footer.jsx           Logo, email
   Logo.jsx             Two-hands logo as inline SVG, colored by brand tokens
   icons.jsx            Inline Lucide-style SVG icons
   KioskDemo/
-    KioskDemo.jsx      The iPad frame, scaling, play/pause, progress
-    useWalkthrough.js  The animation clock (rAF, pauses off screen, reduced motion)
-    timeline.js        Scene order + timings + what each scene shows at time t
+    KioskDemo.jsx      "Try it yourself" button, and which layout to show (iPad or compact)
+    Kiosk.jsx          The click-through check-in: every screen, its copy and its state (saves nothing)
+    Kiosk.module.css   Kiosk screen styles, drawn at a fixed size and scaled to fit
     IdShelf.jsx        The Lilitab ID Scan Shelf drawn beside the iPad
-    scenes/            One file per kiosk screen (Welcome, Details, Health, Agreement, ID, Sign, Done)
-      Kiosk.module.css Kiosk screen styles, drawn at the iPad's 1180×820 size
 public/                Put logo.svg, favicon, og-image.png here
 ```
 

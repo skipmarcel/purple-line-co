@@ -23,11 +23,12 @@ The goal of this page is to collect early-access signups from shop owners.
 - Accessibility: real buttons/links/labels, visible focus, 4.5:1 text contrast, respect `prefers-reduced-motion`.
 
 ## The kiosk demo
-- `components/KioskDemo/timeline.js` is the single source of truth: scene order, durations, and
-  `computeFrame(t)` which returns plain data for the current moment. Scenes only render that data.
-- Kiosk screens are drawn at the iPad 11" landscape size (1180×820) in px, then scaled with a CSS transform.
-- The hero's "Watch a check-in" dispatches `RESTART_DEMO_EVENT`; `useWalkthrough` listens and restarts.
-- The demo pauses when off screen and doesn't autoplay for reduced-motion users.
+- A click-through sample check-in visitors can try, under a large "Try it yourself" button (`KioskDemo.jsx`).
+  `Kiosk.jsx` was ported from the portfolio repo (trac-machine) and holds every screen, its copy and its state.
+- Everything stays in memory: never save or send what visitors type.
+- Screens are drawn at a fixed size in px, then scaled with a CSS transform: the iPad 11" landscape size (1180×820),
+  or an upright iPad (430×655, one question per screen) under 900px. Never frame it as a phone.
+- It must not take focus on page load; after that, each new screen takes focus for keyboard and screen reader users.
 
 ## Open items
 See the TODO list in README.md (founding offer, Instagram, hello@ mailbox).

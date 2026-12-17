@@ -1,17 +1,14 @@
 import styles from './KioskDemo.module.css';
 
 /** The Lilitab iPad ID Scan Shelf: a black plate on an arm at the top left of the kiosk. */
-export default function IdShelf({ frame }) {
-  const onShelf = frame.sceneId === 'id' && frame.cardVisible;
-  const offset = frame.sceneId === 'id' ? -Math.round(frame.cardOffset * 150) : -150;
-
+export default function IdShelf({ hasCard }) {
   return (
     <div className={styles.shelf} aria-hidden="true">
       <div className={styles.shelfRow}>
         <div className={styles.shelfPlate}>
           <div
             className={styles.miniCard}
-            style={{ transform: `translateX(${offset}%)`, opacity: onShelf ? 1 : 0 }}
+            style={{ transform: hasCard ? 'none' : 'translateX(-150%)', opacity: hasCard ? 1 : 0 }}
           >
             <div className={styles.miniCardTop} />
             <div className={styles.miniCardBody}>

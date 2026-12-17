@@ -1,17 +1,7 @@
-'use client';
-
 import { ArrowRight } from './icons';
-import { RESTART_DEMO_EVENT } from './KioskDemo/timeline';
 import styles from './Hero.module.css';
 
 export default function Hero() {
-  // "Watch a check-in": scroll to the iPad and restart the walkthrough from the welcome screen.
-  const watch = (e) => {
-    e.preventDefault();
-    document.getElementById('demo')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    window.dispatchEvent(new CustomEvent(RESTART_DEMO_EVENT));
-  };
-
   return (
     <section id="top" className={`container ${styles.hero}`}>
       <p className={styles.badge}>
@@ -28,9 +18,6 @@ export default function Hero() {
       <div className={styles.actions}>
         <a className="btn btn-primary btn-lg" href="#early-access">
           Get early access <ArrowRight />
-        </a>
-        <a className="btn btn-ghost btn-lg" href="#demo" onClick={watch}>
-          Watch a check-in
         </a>
       </div>
     </section>
